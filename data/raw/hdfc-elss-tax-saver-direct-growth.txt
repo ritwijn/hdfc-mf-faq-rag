@@ -11,7 +11,7 @@ Minimum lumpsum: ₹500
 Lock-in: 3 year(s)
 Riskometer: Very High
 Benchmark: NIFTY 500 Total Return Index
-AUM: ₹15,108.43 Cr
+AUM: ₹16,845.53 Cr
 Launch date: 01-Jan-2013
 Fund manager: Vinay Kulkarni
 SIP allowed: True
