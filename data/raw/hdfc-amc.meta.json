@@ -2,11 +2,11 @@
   "source_id": "hdfc-amc",
   "title": "HDFC Mutual Fund (AMC overview)",
   "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
-  "fetched_at": "2026-12-10T09:51:49Z",
+  "fetched_at": "2026-12-12T11:18:54Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "fetch_method": "http",
-  "text_chars": 10490,
+  "text_chars": 10492,
   "section_count": 7,
   "error": null
 }
