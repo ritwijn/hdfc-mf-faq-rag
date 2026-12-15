@@ -1,6 +1,6 @@
 {
-  "last_ingest_at": "2026-12-12T11:21:05Z",
-  "sources_fetched_at": "2026-12-12T11:18:54Z",
+  "last_ingest_at": "2026-12-15T15:35:43Z",
+  "sources_fetched_at": "2026-12-15T15:33:43Z",
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
   "embedding_dimension": 384,
   "chroma_persist_dir": "data/chroma",
